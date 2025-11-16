@@ -1,0 +1,2548 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 10
+        -max_paths 10
+Design : soc_top
+Version: S-2021.06-SP5-1
+Date   : Tue Nov 11 07:49:11 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.41 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.41 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.41 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: fpu_b_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: y_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  soc_top            5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  fpu_b_reg[13]/CK (DFFR_X1)               0.00 #     0.00 r
+  fpu_b_reg[13]/Q (DFFR_X1)                0.11       0.11 f
+  U2546/ZN (INV_X1)                        0.10       0.21 r
+  U610/Z (CLKBUF_X1)                       0.06       0.27 r
+  U3971/ZN (INV_X1)                        0.03       0.30 f
+  U6652/ZN (NAND2_X1)                      0.04       0.33 r
+  U6552/ZN (NAND2_X1)                      0.03       0.36 f
+  U6541/ZN (INV_X1)                        0.03       0.40 r
+  U6351/ZN (NAND2_X1)                      0.03       0.43 f
+  U4651/ZN (OAI22_X1)                      0.05       0.48 r
+  U4781/ZN (NOR2_X1)                       0.02       0.50 f
+  U3722/ZN (OR2_X1)                        0.07       0.57 f
+  U4661/ZN (OR3_X1)                        0.06       0.63 f
+  U5641/ZN (NAND2_X1)                      0.03       0.66 r
+  U4771/ZN (XNOR2_X2)                      0.08       0.74 r
+  U24310/ZN (AND2_X1)                      0.04       0.78 r
+  U24110/ZN (AND4_X1)                      0.04       0.82 r
+  U24510/ZN (AND4_X1)                      0.04       0.87 r
+  U24410/ZN (AND4_X1)                      0.05       0.91 r
+  U2582/ZN (INV_X1)                        0.02       0.93 f
+  U25811/Z (MUX2_X1)                       0.04       0.98 f
+  U2580/ZN (INV_X1)                        0.04       1.01 r
+  U2524/Z (MUX2_X1)                        0.05       1.06 r
+  U2523/ZN (OR2_X2)                        0.05       1.11 r
+  U25514/ZN (OR2_X1)                       0.05       1.16 r
+  U2955/ZN (NAND2_X1)                      0.03       1.19 f
+  U25415/ZN (AND2_X1)                      0.03       1.22 f
+  U2845/ZN (NAND2_X1)                      0.03       1.24 r
+  U2835/ZN (NAND2_X1)                      0.03       1.27 f
+  U2674/ZN (OR4_X1)                        0.07       1.34 f
+  U2825/ZN (NAND2_X1)                      0.02       1.37 r
+  U24915/ZN (AND4_X1)                      0.06       1.42 r
+  U2589/ZN (INV_X1)                        0.03       1.45 f
+  U865/Z (MUX2_X1)                         0.04       1.49 f
+  U863/ZN (AND2_X1)                        0.06       1.55 f
+  U2584/ZN (NAND2_X1)                      0.04       1.59 r
+  U11181/ZN (NAND4_X1)                     0.04       1.63 f
+  U15981/ZN (INV_X1)                       0.05       1.68 r
+  U15281/Z (MUX2_X1)                       0.07       1.75 f
+  U10701/ZN (INV_X2)                       0.06       1.81 r
+  U25320/ZN (NAND2_X1)                     0.05       1.85 f
+  U25220/ZN (INV_X1)                       0.03       1.88 r
+  U25119/ZN (NAND2_X1)                     0.02       1.91 f
+  U25019/ZN (NAND2_X1)                     0.03       1.94 r
+  U22616/ZN (AOI21_X1)                     0.03       1.96 f
+  U22417/ZN (OR2_X1)                       0.04       2.01 f
+  U20015/ZN (OR3_X1)                       0.05       2.06 f
+  U19816/ZN (NAND2_X1)                     0.02       2.09 r
+  U19515/ZN (AND4_X1)                      0.06       2.15 r
+  U2599/Z (MUX2_X1)                        0.07       2.22 f
+  U2598/ZN (INV_X1)                        0.03       2.25 r
+  U838/ZN (NAND2_X1)                       0.04       2.30 f
+  U2597/ZN (INV_X1)                        0.08       2.38 r
+  U2596/ZN (NAND2_X1)                      0.04       2.42 f
+  U1000/ZN (NAND4_X1)                      0.03       2.45 r
+  U11171/ZN (INV_X1)                       0.03       2.48 f
+  U17411/Z (MUX2_X1)                       0.05       2.54 f
+  U11291/ZN (INV_X1)                       0.03       2.57 r
+  U29315/ZN (NAND2_X1)                     0.04       2.60 f
+  U29215/ZN (INV_X1)                       0.03       2.64 r
+  U29115/ZN (NAND2_X1)                     0.02       2.66 f
+  U29014/ZN (NAND2_X1)                     0.03       2.69 r
+  U28914/ZN (INV_X1)                       0.02       2.71 f
+  U28714/ZN (NAND2_X1)                     0.02       2.73 r
+  U28215/ZN (NAND2_X1)                     0.03       2.77 f
+  U25022/ZN (OR3_X1)                       0.06       2.82 f
+  U28115/ZN (NAND2_X1)                     0.03       2.85 r
+  U28010/ZN (INV_X1)                       0.03       2.88 f
+  U27911/ZN (NAND2_X1)                     0.02       2.90 r
+  U21917/ZN (AND4_X1)                      0.07       2.97 r
+  U6631/Z (MUX2_X1)                        0.08       3.06 f
+  U11221/ZN (NAND3_X1)                     0.05       3.10 r
+  U1992/ZN (INV_X1)                        0.05       3.15 f
+  U16110/ZN (OR3_X1)                       0.09       3.24 f
+  U998/ZN (AOI21_X1)                       0.05       3.30 r
+  U1982/ZN (OR2_X2)                        0.05       3.35 r
+  U26024/ZN (OR2_X1)                       0.04       3.39 r
+  U31916/ZN (NAND2_X1)                     0.03       3.42 f
+  U31816/ZN (NAND2_X1)                     0.03       3.45 r
+  U27014/ZN (OR2_X1)                       0.03       3.48 r
+  U31716/ZN (NAND2_X1)                     0.04       3.52 f
+  U27115/ZN (OR3_X1)                       0.06       3.57 f
+  U31616/ZN (NAND2_X1)                     0.04       3.61 r
+  U31516/ZN (INV_X1)                       0.03       3.64 f
+  U31418/ZN (NAND2_X1)                     0.03       3.66 r
+  U23220/ZN (AND4_X1)                      0.07       3.73 r
+  U2613/Z (MUX2_X1)                        0.08       3.81 f
+  U26111/ZN (INV_X1)                       0.05       3.86 r
+  U813/ZN (NAND2_X1)                       0.08       3.94 f
+  U2104/ZN (INV_X1)                        0.05       4.00 r
+  U2160/ZN (NAND2_X1)                      0.03       4.03 f
+  U2157/ZN (NAND2_X1)                      0.02       4.05 r
+  U1024/ZN (NOR2_X1)                       0.02       4.07 f
+  U10641/ZN (AOI21_X1)                     0.03       4.10 r
+  U786/ZN (OR2_X1)                         0.05       4.15 r
+  U16910/Z (BUF_X1)                        0.05       4.20 r
+  U37414/ZN (NAND2_X1)                     0.04       4.25 f
+  U37315/ZN (INV_X1)                       0.03       4.28 r
+  U37215/ZN (NAND2_X1)                     0.02       4.30 f
+  U28424/ZN (AND2_X1)                      0.03       4.33 f
+  U36316/ZN (NAND2_X1)                     0.03       4.36 r
+  U36219/ZN (NAND2_X1)                     0.04       4.39 f
+  U29629/ZN (OR3_X1)                       0.06       4.45 f
+  U36120/ZN (NAND2_X1)                     0.04       4.48 r
+  U36020/ZN (INV_X1)                       0.03       4.52 f
+  U35919/ZN (NAND2_X1)                     0.03       4.55 r
+  U35820/ZN (NAND2_X1)                     0.03       4.58 f
+  U35621/ZN (OAI33_X1)                     0.05       4.63 r
+  U2623/ZN (INV_X1)                        0.02       4.65 f
+  U26211/Z (MUX2_X1)                       0.05       4.70 f
+  U2619/ZN (INV_X1)                        0.05       4.75 r
+  U835/ZN (NAND2_X1)                       0.08       4.83 f
+  U23121/ZN (INV_X1)                       0.07       4.90 r
+  U2259/ZN (NAND2_X1)                      0.03       4.93 f
+  U2257/ZN (NAND2_X1)                      0.02       4.96 r
+  U1019/ZN (NOR2_X1)                       0.02       4.98 f
+  U10511/ZN (AOI21_X1)                     0.03       5.00 r
+  U785/ZN (OR2_X1)                         0.04       5.04 r
+  U388113/ZN (NAND2_X1)                    0.04       5.08 f
+  U387112/ZN (INV_X1)                      0.03       5.11 r
+  U386107/ZN (NAND2_X1)                    0.02       5.13 f
+  U38527/ZN (NAND2_X1)                     0.03       5.16 r
+  U38423/ZN (INV_X1)                       0.02       5.18 f
+  U38224/ZN (NAND2_X1)                     0.02       5.20 r
+  U37625/ZN (NAND2_X1)                     0.03       5.24 f
+  U31129/ZN (OR3_X1)                       0.06       5.30 f
+  U37524/ZN (NAND2_X1)                     0.04       5.33 r
+  U37423/ZN (INV_X1)                       0.03       5.36 f
+  U37324/ZN (NAND2_X1)                     0.03       5.39 r
+  U37225/ZN (NAND2_X1)                     0.04       5.43 f
+  U37026/ZN (OAI33_X1)                     0.07       5.50 r
+  U11910/Z (MUX2_X1)                       0.06       5.56 r
+  U2625/ZN (INV_X1)                        0.04       5.60 f
+  U10661/ZN (NAND3_X1)                     0.04       5.64 r
+  U1005/ZN (NAND4_X1)                      0.10       5.74 f
+  U367/Z (BUF_X1)                          0.08       5.82 f
+  U997/ZN (AOI21_X1)                       0.05       5.87 r
+  U2430/ZN (OR2_X2)                        0.06       5.93 r
+  U32630/ZN (OR2_X1)                       0.04       5.97 r
+  U409115/ZN (NAND2_X1)                    0.03       6.00 f
+  U408116/ZN (NAND2_X1)                    0.03       6.03 r
+  U407115/ZN (INV_X1)                      0.03       6.05 f
+  U406116/ZN (NAND2_X1)                    0.03       6.08 r
+  U405116/ZN (NAND2_X1)                    0.04       6.12 f
+  U33129/ZN (OR3_X1)                       0.06       6.17 f
+  U404116/ZN (NAND2_X1)                    0.04       6.21 r
+  U403116/ZN (INV_X1)                      0.03       6.24 f
+  U402116/ZN (NAND2_X1)                    0.03       6.27 r
+  U401116/ZN (NAND2_X1)                    0.04       6.31 f
+  U27827/ZN (OR4_X1)                       0.07       6.38 f
+  U27622/ZN (NAND2_X1)                     0.04       6.42 r
+  U2629/Z (MUX2_X1)                        0.06       6.48 r
+  U2555/ZN (NAND2_X1)                      0.04       6.52 f
+  U8221/ZN (INV_X1)                        0.11       6.63 r
+  U2554/ZN (NAND2_X1)                      0.06       6.69 f
+  U2497/ZN (INV_X1)                        0.07       6.75 r
+  U2252/Z (BUF_X1)                         0.08       6.83 r
+  U2496/ZN (NAND2_X1)                      0.04       6.87 f
+  U2495/ZN (OAI211_X1)                     0.03       6.90 r
+  U2494/ZN (OR2_X2)                        0.05       6.95 r
+  U453116/ZN (NAND2_X1)                    0.05       7.00 f
+  U452116/ZN (INV_X1)                      0.03       7.03 r
+  U451116/ZN (NAND2_X1)                    0.02       7.05 f
+  U34134/ZN (AND2_X1)                      0.03       7.08 f
+  U443119/ZN (NAND2_X1)                    0.03       7.11 r
+  U442119/ZN (NAND2_X1)                    0.04       7.15 f
+  U35941/ZN (OR3_X1)                       0.06       7.20 f
+  U441121/ZN (NAND2_X1)                    0.04       7.24 r
+  U440120/ZN (INV_X1)                      0.03       7.27 f
+  U439120/ZN (NAND2_X1)                    0.03       7.30 r
+  U438120/ZN (NAND2_X1)                    0.05       7.34 f
+  U30239/ZN (OR3_X1)                       0.06       7.40 f
+  U30040/ZN (NAND2_X1)                     0.04       7.45 r
+  U2567/Z (MUX2_X1)                        0.07       7.52 f
+  U16010/ZN (NAND2_X1)                     0.04       7.55 r
+  U2001/ZN (INV_X1)                        0.05       7.61 f
+  U2566/ZN (NAND2_X1)                      0.04       7.65 r
+  U15710/ZN (NAND3_X1)                     0.06       7.70 f
+  U2012/ZN (INV_X1)                        0.12       7.83 r
+  U24611/ZN (NAND2_X1)                     0.05       7.87 f
+  U2460/ZN (NAND2_X1)                      0.03       7.90 r
+  U2456/ZN (OR2_X2)                        0.05       7.95 r
+  U597104/ZN (NAND2_X1)                    0.05       8.00 f
+  U596104/ZN (INV_X1)                      0.03       8.03 r
+  U595105/ZN (NAND2_X1)                    0.02       8.06 f
+  U594105/ZN (NAND2_X1)                    0.03       8.09 r
+  U451125/ZN (OAI22_X1)                    0.04       8.12 f
+  U593106/ZN (INV_X1)                      0.03       8.15 r
+  U592107/ZN (NAND2_X1)                    0.03       8.18 f
+  U37442/ZN (AND2_X1)                      0.03       8.21 f
+  U37846/ZN (NAND2_X1)                     0.03       8.23 r
+  U37645/ZN (NAND2_X1)                     0.07       8.30 f
+  U464123/ZN (OR3_X1)                      0.06       8.36 f
+  U561112/ZN (NAND2_X1)                    0.02       8.39 r
+  U463124/ZN (AND2_X1)                     0.03       8.42 r
+  U2578/ZN (INV_X1)                        0.02       8.44 f
+  U2577/Z (MUX2_X1)                        0.04       8.48 f
+  U2573/ZN (INV_X1)                        0.04       8.52 r
+  U25711/ZN (NAND2_X1)                     0.03       8.55 f
+  U2570/Z (MUX2_X1)                        0.04       8.59 f
+  U1027/ZN (NAND3_X1)                      0.04       8.64 r
+  U2515/ZN (INV_X1)                        0.04       8.67 f
+  U2513/ZN (NAND2_X1)                      0.04       8.71 r
+  U25121/ZN (INV_X1)                       0.03       8.74 f
+  U18110/Z (BUF_X1)                        0.06       8.80 f
+  U2288/ZN (NAND2_X1)                      0.04       8.84 r
+  U806/ZN (NAND4_X1)                       0.06       8.91 f
+  U805/Z (CLKBUF_X1)                       0.05       8.96 f
+  U405134/ZN (INV_X1)                      0.03       8.99 r
+  U404134/ZN (NAND2_X1)                    0.03       9.02 f
+  U403134/ZN (INV_X1)                      0.03       9.05 r
+  U35847/ZN (OAI22_X1)                     0.03       9.08 f
+  U401134/ZN (INV_X1)                      0.03       9.11 r
+  U35946/ZN (OAI221_X1)                    0.04       9.15 f
+  U395133/ZN (NAND2_X1)                    0.03       9.17 r
+  U30742/ZN (AND2_X1)                      0.03       9.21 r
+  U36047/ZN (OAI211_X1)                    0.04       9.24 f
+  U33137/ZN (AND4_X1)                      0.03       9.27 f
+  U33037/ZN (OR3_X1)                       0.05       9.32 f
+  U2634/Z (MUX2_X1)                        0.04       9.36 f
+  U26321/Z (MUX2_X1)                       0.04       9.40 f
+  U105611/ZN (AOI222_X1)                   0.04       9.44 r
+  U105614/ZN (NAND2_X1)                    0.03       9.47 f
+  y_reg[0]/D (DFFR_X1)                     0.01       9.48 f
+  data arrival time                                   9.48
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  y_reg[0]/CK (DFFR_X1)                    0.00       9.50 r
+  library setup time                      -0.02       9.48
+  data required time                                  9.48
+  -----------------------------------------------------------
+  data required time                                  9.48
+  data arrival time                                  -9.48
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1

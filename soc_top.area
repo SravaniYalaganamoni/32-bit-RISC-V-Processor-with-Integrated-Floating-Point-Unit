@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : soc_top
+Version: S-2021.06-SP5-1
+Date   : Tue Nov 11 07:48:59 2025
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /synopsys/Nangate_FreePDK45/NangateOpenCellLibrary_PDKv1_3_v2010_12/Front_End/Liberty/CCS/NangateOpenCellLibrary.db)
+
+Number of ports:                            2
+Number of nets:                        155998
+Number of cells:                       121178
+Number of combinational cells:          86547
+Number of sequential cells:             34612
+Number of macros/black boxes:               0
+Number of buf/inv:                      10327
+Number of references:                      47
+
+Combinational area:             104653.446270
+Buf/Inv area:                     6797.895921
+Noncombinational area:          156524.502397
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                261177.948667
+Total area:                 undefined
+1
